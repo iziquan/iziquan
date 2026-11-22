@@ -15,5 +15,4 @@ Hello, my name is MinhQuan. I'm a 🐣 developer with a strong curiosity for exp
 
 [![Top Languagues](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000)]()
 
-![footer](https://capsule-render.vercel.app/api?type=wave&color=gradient&height=150&section=footer)
 </div>
