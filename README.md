@@ -4,8 +4,11 @@
 
 ### `$ iziquan`
 
+</div>
+
 # About Me :
-Hello, my name is MinhQuan. I'm a developer with a strong curiosity for exploring technology.
+
+Hello, my name is Minh Quan. I'm a developer with a strong curiosity for exploring technology.<br>
 My passion for programming began as a simple hobby, but quickly grew into a deeper interest and personal pursuit.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -14,6 +17,4 @@ My passion for programming began as a simple hobby, but quickly grew into a deep
 
 <img align="left" src="https://github-readme-stats-one-bice.vercel.app/api?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000&include_all_commits=true" />
 
-[![Top Languagues](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000)]()
-
-</div>
+[![Top Languages](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000)]()
