@@ -4,8 +4,9 @@
 
 ### `$ iziquan`
 
-# 💫 - About Me :
-Hello, my name is MinhQuan. I'm a 🐣 developer with a strong curiosity for exploring technology. My passion for programming began as a simple hobby, but quickly grew into a deeper interest and personal pursuit.
+# About Me :
+Hello, my name is MinhQuan. I'm a developer with a strong curiosity for exploring technology.
+My passion for programming began as a simple hobby, but quickly grew into a deeper interest and personal pursuit.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
