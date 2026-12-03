@@ -13,8 +13,11 @@ My passion for programming began as a simple hobby, but quickly grew into a deep
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-
-
-<img align="left" src="https://github-readme-stats-one-bice.vercel.app/api?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000&include_all_commits=true" />
-
-[![Top Languages](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iziquan&theme=tokyonight&show_icons=true&hide_border=true&bg_color=00000000)]()
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=iziquan&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent">
+    <img width="419" height="165" src="https://github-stats-extended.vercel.app/api?username=iziquan&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent" alt="GitHub Stats" />
+  </a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=iziquan&layout=compact&langs_count=6&theme=transparent">
+    <img width="300" height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=iziquan&layout=compact&langs_count=6&theme=transparent" alt="Top Languages" />
+  </a>
+</p>
