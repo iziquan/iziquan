@@ -6,7 +6,7 @@
 
 </div>
 
-# About Me :
+# 👨‍💻 About Me :
 
 Hello, my name is Minh Quan. I'm a developer with a strong curiosity for exploring technology.<br>
 My passion for programming began as a simple hobby, but quickly grew into a deeper interest and personal pursuit.
